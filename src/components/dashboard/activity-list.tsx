@@ -20,7 +20,7 @@ const ActivityList = () => {
   } = useQuery<Project[]>({
     queryKey: ["projects"],
     queryFn: async () => {
-      const response = await fetch("http://localhost:3001/projects");
+      const response = await fetch("/api/projects");
       if (!response.ok) throw new Error("Network response was not ok");
       return response.json();
     },

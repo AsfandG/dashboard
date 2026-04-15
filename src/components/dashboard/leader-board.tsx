@@ -16,7 +16,7 @@ const Leaderboard = () => {
   } = useQuery<LeaderboardEntry[]>({
     queryKey: ["leaderboard"],
     queryFn: async () => {
-      const response = await fetch("http://localhost:3001/leaderboard");
+      const response = await fetch("/api/leaderboard");
       if (!response.ok) throw new Error("Failed to fetch leaderboard");
       return response.json();
     },
