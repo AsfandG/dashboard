@@ -6,9 +6,10 @@
     "module": "ESNext",
     "skipLibCheck": true,
 
-    /* Bundler mode */
-    "moduleResolution": "bundler",
-    "allowImportingTsExtensions": true,
+    /* Bundler mode & Node Compatibility */
+    "moduleResolution": "bundler", // Changed from 'bundler' for better API support
+    "esModuleInterop": true, // Required for importing json-server
+    "allowSyntheticDefaultImports": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
@@ -20,6 +21,6 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src", "api"],
+  "include": ["src", "api", "db.json"], // Added db.json just to be safe
   "references": [{ "path": "./tsconfig.node.json" }]
 }
