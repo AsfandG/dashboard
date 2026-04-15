@@ -1,9 +1,4 @@
-import {
-  LayoutDashboard,
-  ClipboardList,
-  Cpu,
-  ArchiveRestore,
-} from "lucide-react";
+import { ClipboardList, Cpu, ArchiveRestore } from "lucide-react";
 import { useStore } from "../../store/useStore";
 
 const Sidebar = () => {
