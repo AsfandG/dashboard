@@ -1,30 +1,47 @@
-# React + TypeScript + Vite
+2. Configure the Mock Backend
+   The project uses json-server to simulate a REST API. Ensure your db.json file is in the root directory.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+To start the API server:
 
-Currently, two official plugins are available:
+Bash
+npx json-server --watch db.json --port 3001
+Note: The frontend is configured to communicate with http://localhost:3001. Keep this terminal window open.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+3. Start the Development Server
+   In a new terminal window, start the React application:
 
-## Expanding the ESLint configuration
+Bash
+npm run dev
+The application will usually be available at http://localhost:5173.
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+💡 Key Features Implemented
 
-- Configure the top-level `parserOptions` property like this:
+1. State Management (Zustand)
+   Used to track global data that needs to be accessed across disjointed components:
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
-```
+Selected Project: Synchronizes the main list with the detail view.
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+User Data: Manages XP and profile info for the Navbar and Progress cards.
+
+UI State: Controls sidebar toggles and active navigation links.
+
+2. Performance Optimizations
+   Lazy Loading: ActivityList and Leaderboard are loaded only when needed using React.lazy and Suspense.
+
+Memoization: High-frequency components use React.memo to prevent unnecessary re-renders.
+
+Optimized Selectors: Zustand selectors ensure components only re-render when their specific data slice changes.
+
+3. Interactive UX
+   Draggable Progress Bar: A custom-built TypeScript component that allows users to manually adjust XP values with real-time feedback.
+
+Leaderboard Rankings: Fetched dynamically with specialized "Winner" badges for top-ranked users.
+
+Responsive Layout: A mobile-first grid system that adapts from a single column (mobile) to a complex dashboard layout (desktop).
+
+📊 API Reference
+The application expects the following structure from db.json:
+
+Endpoint Method Description
+/projects GET Returns list of test projects
+/leaderboard GET Returns ranked user list
