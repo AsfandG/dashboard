@@ -1,0 +1,47 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Logica Test - Session A",
+      "description": "Comprehensive evaluation of logical reasoning and pattern recognition.",
+      "imageUrl": "https://bachecaa.vercel.app/image/images.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Admin Dashboard Prep",
+      "description": "Data structures and UI management assessment for administrators.",
+      "imageUrl": "https://bachecaa.vercel.app/image/images.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Simulation Archive 2024",
+      "description": "Historical data analysis from previous year simulations.",
+      "imageUrl": "https://bachecaa.vercel.app/image/images.jpg"
+    }
+  ],
+  "leaderboard": [
+    {
+      "id": "1",
+      "name": "Giulia Verdini",
+      "points": 2980,
+      "stars": 5,
+      "avatar": "https://plus.unsplash.com/premium_photo-1723867331866-e112500178a4?q=80&w=527&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "2",
+      "name": "Marco Rossi",
+      "points": 2750,
+      "stars": 4,
+      "avatar": "https://plus.unsplash.com/premium_photo-1723867331866-e112500178a4?q=80&w=527&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "3",
+      "name": "Elena Bianchi",
+      "points": 2500,
+      "stars": 4,
+      "avatar": "https://plus.unsplash.com/premium_photo-1723867331866-e112500178a4?q=80&w=527&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }
+  ],
+  "user": { "name": "Giulia", "xp": 500 },
+  "notes": []
+}
